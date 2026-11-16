@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="evalve. Ideas into apps. Thoughtfully built, ready for what's next." src="assets/banner-light.svg" width="100%">
+  <img alt="evalve. Improving AI Agents through Automated Replay-based Evals." src="assets/banner-light.svg" width="100%">
 </picture>
 
 </div>
