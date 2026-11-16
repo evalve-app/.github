@@ -77,6 +77,6 @@ Each repo's README has its setup steps. Start with the row for the part you work
   <img alt="evalve icon" src="assets/evalve-icon-color.svg" width="32">
 </picture>
 
-<sub>Built with care by evalve-app · <a href="https://github.com/orgs/evalve-app/repositories">All repositories</a></sub>
+<sub>Built with care by the evalve team · <a href="https://github.com/orgs/evalve-app/repositories">All repositories</a></sub>
 
 </div>
