@@ -10,7 +10,7 @@
 
 ## Welcome
 
-Evalve helps a team improve an AI agent one change at a time. It runs one shared Kitaru server on AWS. Teammates connect their agents to it, then use the Evalve dashboard and loop skills to replay a fixed cohort of sessions after each change.
+Evalve helps a team improve an AI agent one change at a time. It runs one shared Kitaru server on AWS. Teammates connect their agents to it, then use the Evalve dashboard and loop skills to replay[...]
 
 Each repo's README has its setup steps. Start with the row for the part you work on.
 
@@ -43,9 +43,9 @@ Each repo's README has its setup steps. Start with the row for the part you work
     <td><a href="https://github.com/evalve-app/loop-skills#readme"><code>README.md</code></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/evalve-app/kitaru-deployment-test"><code>kitaru-deployment-test</code></a></td>
+    <td><a href="https://github.com/evalve-app/evalve-deploy"><code>evalve-deploy</code></a></td>
     <td>The Evalve CLI. It deploys one shared Kitaru server to AWS.</td>
-    <td><a href="https://github.com/evalve-app/kitaru-deployment-test/blob/main/docs/team-quickstart.md"><code>team-quickstart.md</code></a></td>
+    <td><a href="https://github.com/evalve-app/evalve-deploy/blob/main/docs/team-quickstart.md"><code>team-quickstart.md</code></a></td>
   </tr>
 </table>
 
