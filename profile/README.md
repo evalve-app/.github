@@ -10,7 +10,7 @@
 
 ## Welcome
 
-Evalve helps a team improve an AI agent one change at a time. It runs one shared Kitaru server on AWS. Teammates connect their agents to it, then use the Evalve dashboard and loop skills to replay[...]
+Evalve helps a team improve an AI agent one change at a time. It runs one shared Kitaru server on AWS. Teammates connect their agents to it, then use the Evalve dashboard and loop skills to replay evals.
 
 Each repo's README has its setup steps. Start with the row for the part you work on.
 
@@ -23,19 +23,19 @@ Each repo's README has its setup steps. Start with the row for the part you work
     <th align="left">Start here</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/evalve-app/evalve-ui"><code>evalve-ui</code></a></td>
+    <td><a href="https://github.com/evalve-app/evalve-ui"><code>evalve&#8209;ui</code></a></td>
     <td>The Evalve dashboard. A React app that uses the Kitaru API and replaces Kitaru's bundled UI.</td>
     <td><a href="https://github.com/evalve-app/evalve-ui/blob/main/HANDOFF.md"><code>HANDOFF.md</code></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/evalve-app/evalve-backend"><code>evalve-backend</code></a></td>
+    <td><a href="https://github.com/evalve-app/evalve-backend"><code>evalve&#8209;backend</code></a></td>
     <td>Stores loop data. Callers sign in with their Kitaru credential. It has no accounts of its own.</td>
     <td><a href="https://github.com/evalve-app/evalve-backend#readme"><code>README.md</code></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/evalve-app/evalve-deploy"><code>evalve-deploy</code></a></td>
+    <td><a href="https://github.com/evalve-app/evalve-deploy"><code>evalve&#8209;deploy</code></a></td>
     <td>The Evalve CLI. It deploys one shared Kitaru server to AWS.</td>
-    <td><a href="https://github.com/evalve-app/evalve-deploy/blob/main/docs/team-quickstart.md"><code>team-quickstart.md</code></a></td>
+    <td><a href="https://github.com/evalve-app/evalve-deploy/blob/main/docs/team-quickstart.md"><code>team&#8209;quickstart.md</code></a></td>
   </tr>
 </table>
 
