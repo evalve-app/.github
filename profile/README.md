@@ -33,16 +33,6 @@ Each repo's README has its setup steps. Start with the row for the part you work
     <td><a href="https://github.com/evalve-app/evalve-backend#readme"><code>README.md</code></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/evalve-app/design-system"><code>design-system</code></a></td>
-    <td>Design tokens and the rules for using them. Figma is the source of truth.</td>
-    <td><a href="https://github.com/evalve-app/design-system/blob/main/DESIGN.md"><code>DESIGN.md</code></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/evalve-app/loop-skills"><code>loop-skills</code></a></td>
-    <td>Claude Code skills that iterate an agent against a fixed Kitaru cohort, one change at a time.</td>
-    <td><a href="https://github.com/evalve-app/loop-skills#readme"><code>README.md</code></a></td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/evalve-app/evalve-deploy"><code>evalve-deploy</code></a></td>
     <td>The Evalve CLI. It deploys one shared Kitaru server to AWS.</td>
     <td><a href="https://github.com/evalve-app/evalve-deploy/blob/main/docs/team-quickstart.md"><code>team-quickstart.md</code></a></td>
